@@ -81,12 +81,12 @@
    "rpds-py",
    "shapely",
    "shellingham",
-   "six",
    "tabulate",
    "toolz",
    "typer",
    "typing-extensions",
    "typing-inspection",
+   "tzdata",
    "xarray"
   ],
   "all": [
@@ -116,6 +116,7 @@
    "markdown-it-py",
    "matplotlib",
    "mdurl",
+   "msgspec",
    "netcdf4",
    "numcodecs",
    "numexpr",
@@ -141,12 +142,12 @@
    "rpds-py",
    "shapely",
    "shellingham",
-   "six",
    "tabulate",
    "toolz",
    "typer",
    "typing-extensions",
    "typing-inspection",
+   "tzdata",
    "xarray",
    "zarr"
   ]
